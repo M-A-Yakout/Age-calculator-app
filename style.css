@@ -1,0 +1,121 @@
+@font-face {
+    font-family: "Dm";
+    src: url(assets/fonts/Poppins-BoldItalic.ttf);
+}
+
+@font-face {
+    font-family: "title";
+    src: url(assets/fonts/Poppins-Regular.ttf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Dm';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    flex-direction: column;
+}
+
+.card {
+    background-color: white;
+    max-width: 600px;
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    border-bottom-right-radius: 30%;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+    font-family: "title";
+    font-style: normal;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 12px;
+}
+
+.field input {
+    width: 80px;
+    height: 50px;
+    text-align: center;
+    font-weight: 800;
+}
+
+.card hr {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.btn {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.btn button {
+    position: absolute;
+    translate: -30px -50%;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    padding: 10px;
+    background-color: #854dff;
+}
+
+.btn button:hover {
+    background-color: #000000;
+}
+
+.text {
+    padding: 30px;
+}
+
+.text {
+    line-height: 1;
+    font-size: 2rem;
+    font-style: italic;
+}
+
+.text span {
+    color: #854dff;
+}
+
+@media screen and (max-width:610px) {
+    .btn button {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, auto);
+    }
+
+    .title{
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .card{
+        width: 80%;
+        min-width: 325px;
+        padding-bottom: 30px;
+    }
+
+    h1{
+        font-size: 3.5rem;
+    }
+}
